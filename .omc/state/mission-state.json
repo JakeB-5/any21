@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-03-19T09:10:31.143Z",
+  "updatedAt": "2026-03-19T09:13:18.106Z",
   "missions": [
     {
       "id": "session:575740fd-2b41-4066-993a-f270ec04605c:none",
@@ -7,15 +7,15 @@
       "name": "none",
       "objective": "Session mission",
       "createdAt": "2026-03-19T09:01:57.028Z",
-      "updatedAt": "2026-03-19T09:10:31.143Z",
+      "updatedAt": "2026-03-19T09:13:18.106Z",
       "status": "running",
-      "workerCount": 7,
+      "workerCount": 11,
       "taskCounts": {
-        "total": 7,
+        "total": 11,
         "pending": 0,
         "blocked": 0,
-        "inProgress": 2,
-        "completed": 5,
+        "inProgress": 1,
+        "completed": 10,
         "failed": 0
       },
       "agents": [
@@ -73,47 +73,87 @@
           "name": "project-init:a63d28e",
           "role": "project-init",
           "ownership": "a63d28e6d415c9412",
-          "status": "running",
+          "status": "done",
           "currentStep": null,
-          "latestUpdate": null,
+          "latestUpdate": "completed",
           "completedSummary": null,
-          "updatedAt": "2026-03-19T09:03:00.265Z"
+          "updatedAt": "2026-03-19T09:11:13.153Z"
         },
         {
           "name": "architect:a993f1d",
           "role": "architect",
           "ownership": "a993f1d566d129ba7",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:12:24.138Z"
+        },
+        {
+          "name": "project-init:ab30307",
+          "role": "project-init",
+          "ownership": "ab3030742302debf6",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:11:54.532Z"
+        },
+        {
+          "name": "project-init:a15febe",
+          "role": "project-init",
+          "ownership": "a15febe4ee893f5b9",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:12:34.382Z"
+        },
+        {
+          "name": "project-init:af443b4",
+          "role": "project-init",
+          "ownership": "af443b48eabdeb99f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T09:13:17.945Z"
+        },
+        {
+          "name": "project-init:aa146eb",
+          "role": "project-init",
+          "ownership": "aa146eb0877d0dec9",
           "status": "running",
           "currentStep": null,
           "latestUpdate": null,
           "completedSummary": null,
-          "updatedAt": "2026-03-19T09:10:31.143Z"
+          "updatedAt": "2026-03-19T09:13:18.106Z"
         }
       ],
       "timeline": [
         {
-          "id": "session-stop:ab4c22452035c5bac:2026-03-19T09:08:11.136Z",
-          "at": "2026-03-19T09:08:11.136Z",
-          "kind": "completion",
-          "agent": "executor:ab4c224",
-          "detail": "completed",
-          "sourceKey": "session-stop:ab4c22452035c5bac"
-        },
-        {
-          "id": "session-stop:ab02feea896d8e467:2026-03-19T09:09:58.240Z",
-          "at": "2026-03-19T09:09:58.240Z",
-          "kind": "completion",
-          "agent": "executor:ab02fee",
-          "detail": "completed",
-          "sourceKey": "session-stop:ab02feea896d8e467"
-        },
-        {
-          "id": "session-start:a993f1d566d129ba7:2026-03-19T09:10:31.143Z",
-          "at": "2026-03-19T09:10:31.143Z",
+          "id": "session-start:af443b48eabdeb99f:2026-03-19T09:12:34.546Z",
+          "at": "2026-03-19T09:12:34.546Z",
           "kind": "update",
-          "agent": "architect:a993f1d",
-          "detail": "started architect:a993f1d",
-          "sourceKey": "session-start:a993f1d566d129ba7"
+          "agent": "project-init:af443b4",
+          "detail": "started project-init:af443b4",
+          "sourceKey": "session-start:af443b48eabdeb99f"
+        },
+        {
+          "id": "session-stop:af443b48eabdeb99f:2026-03-19T09:13:17.945Z",
+          "at": "2026-03-19T09:13:17.945Z",
+          "kind": "completion",
+          "agent": "project-init:af443b4",
+          "detail": "completed",
+          "sourceKey": "session-stop:af443b48eabdeb99f"
+        },
+        {
+          "id": "session-start:aa146eb0877d0dec9:2026-03-19T09:13:18.106Z",
+          "at": "2026-03-19T09:13:18.106Z",
+          "kind": "update",
+          "agent": "project-init:aa146eb",
+          "detail": "started project-init:aa146eb",
+          "sourceKey": "session-start:aa146eb0877d0dec9"
         }
       ]
     }

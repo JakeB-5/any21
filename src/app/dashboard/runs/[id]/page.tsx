@@ -1,6 +1,6 @@
 'use client'
 
-import { notFound, useParams } from 'next/navigation'
+import { useParams } from 'next/navigation'
 import Link from 'next/link'
 import {
   ArrowLeft,
@@ -259,7 +259,11 @@ export default function RunDetailPage() {
   const { id } = useParams<{ id: string }>()
   const run = mockRuns.find((r) => r.id === id)
 
-  if (!run) return notFound()
+  if (!run) return (
+    <div className="flex items-center justify-center min-h-screen">
+      <p className="text-muted-foreground">Run not found</p>
+    </div>
+  )
 
   // Associate trace events with this run (all use mockTraceEvents for demo)
   const events = mockTraceEvents

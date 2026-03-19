@@ -11,3 +11,12 @@
 {"t":0,"agent":"ab4c224","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":374108}
 {"t":0,"agent":"ab02fee","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":452069}
 {"t":0,"agent":"a993f1d","agent_type":"architect","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a63d28e","agent_type":"project-init","event":"agent_stop","success":true,"duration_ms":492888}
+{"t":0,"agent":"ab30307","agent_type":"project-init","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"ab30307","agent_type":"project-init","event":"agent_stop","success":true,"duration_ms":41219}
+{"t":0,"agent":"a15febe","agent_type":"project-init","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a993f1d","agent_type":"architect","event":"agent_stop","success":true,"duration_ms":112995}
+{"t":0,"agent":"a15febe","agent_type":"project-init","event":"agent_stop","success":true,"duration_ms":39685}
+{"t":0,"agent":"af443b4","agent_type":"project-init","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"af443b4","agent_type":"project-init","event":"agent_stop","success":true,"duration_ms":43399}
+{"t":0,"agent":"aa146eb","agent_type":"project-init","event":"agent_start","parent_mode":"none"}

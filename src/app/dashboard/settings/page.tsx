@@ -137,7 +137,10 @@ export default function SettingsPage() {
 
   const handleCreate = () => {
     if (!newKeyName.trim()) return;
-    const generated = "any21_" + Math.random().toString(36).slice(2, 10) + Math.random().toString(36).slice(2, 10);
+    // Use crypto.getRandomValues for cryptographically secure key generation
+    const bytes = new Uint8Array(24);
+    crypto.getRandomValues(bytes);
+    const generated = "any21_" + Array.from(bytes).map(b => b.toString(16).padStart(2, "0")).join("");
     const newKey: ApiKey = {
       id: "key_" + Date.now(),
       name: newKeyName.trim(),

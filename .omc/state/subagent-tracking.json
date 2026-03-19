@@ -50,18 +50,56 @@
       "agent_type": "project-init",
       "started_at": "2026-03-19T09:03:00.265Z",
       "parent_mode": "none",
-      "status": "running"
+      "status": "completed",
+      "completed_at": "2026-03-19T09:11:13.153Z",
+      "duration_ms": 492888
     },
     {
       "agent_id": "a993f1d566d129ba7",
       "agent_type": "oh-my-claudecode:architect",
       "started_at": "2026-03-19T09:10:31.143Z",
       "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:12:24.138Z",
+      "duration_ms": 112995
+    },
+    {
+      "agent_id": "ab3030742302debf6",
+      "agent_type": "project-init",
+      "started_at": "2026-03-19T09:11:13.313Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:11:54.532Z",
+      "duration_ms": 41219
+    },
+    {
+      "agent_id": "a15febe4ee893f5b9",
+      "agent_type": "project-init",
+      "started_at": "2026-03-19T09:11:54.697Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:12:34.382Z",
+      "duration_ms": 39685
+    },
+    {
+      "agent_id": "af443b48eabdeb99f",
+      "agent_type": "project-init",
+      "started_at": "2026-03-19T09:12:34.546Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T09:13:17.945Z",
+      "duration_ms": 43399
+    },
+    {
+      "agent_id": "aa146eb0877d0dec9",
+      "agent_type": "project-init",
+      "started_at": "2026-03-19T09:13:18.106Z",
+      "parent_mode": "none",
       "status": "running"
     }
   ],
-  "total_spawned": 7,
-  "total_completed": 5,
+  "total_spawned": 11,
+  "total_completed": 10,
   "total_failed": 0,
-  "last_updated": "2026-03-19T09:10:31.246Z"
+  "last_updated": "2026-03-19T09:13:18.208Z"
 }

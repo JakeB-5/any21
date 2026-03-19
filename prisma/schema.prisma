@@ -42,6 +42,9 @@ model Run {
   startedAt        DateTime  @default(now())
   endedAt          DateTime?
   createdAt        DateTime  @default(now())
+
+  @@index([status, createdAt])
+  @@index([projectId])
 }
 
 model Event {
@@ -59,4 +62,6 @@ model Event {
   parentId  String?
   level     Int      @default(0)
   createdAt DateTime @default(now())
+
+  @@index([runId, createdAt])
 }

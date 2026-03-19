@@ -48,7 +48,7 @@ export default function RunsPage() {
   const filtered = mockRuns.filter((run) => {
     const matchesSearch =
       run.name.toLowerCase().includes(search.toLowerCase()) ||
-      run.model.toLowerCase().includes(search.toLowerCase());
+      (run.model ?? "").toLowerCase().includes(search.toLowerCase());
     const matchesTab = tab === "all" || run.status === tab;
     return matchesSearch && matchesTab;
   });
