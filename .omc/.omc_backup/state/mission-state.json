@@ -1,0 +1,99 @@
+{
+  "updatedAt": "2026-03-19T08:53:06.035Z",
+  "missions": [
+    {
+      "id": "session:4d356df4-fa54-4789-925e-53b094828783:none",
+      "source": "session",
+      "name": "none",
+      "objective": "Session mission",
+      "createdAt": "2026-03-19T08:44:47.563Z",
+      "updatedAt": "2026-03-19T08:53:06.035Z",
+      "status": "done",
+      "workerCount": 4,
+      "taskCounts": {
+        "total": 4,
+        "pending": 0,
+        "blocked": 0,
+        "inProgress": 0,
+        "completed": 4,
+        "failed": 0
+      },
+      "agents": [
+        {
+          "name": "scientist:a2051cd",
+          "role": "scientist",
+          "ownership": "a2051cd239bb0b41c",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T08:49:30.858Z"
+        },
+        {
+          "name": "scientist:aafdda8",
+          "role": "scientist",
+          "ownership": "aafdda86cb84b57b6",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T08:49:02.749Z"
+        },
+        {
+          "name": "scientist:aa74db3",
+          "role": "scientist",
+          "ownership": "aa74db37cedd2d2c7",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T08:51:35.828Z"
+        },
+        {
+          "name": "architect:a949f00",
+          "role": "architect",
+          "ownership": "a949f004b042eb84f",
+          "status": "done",
+          "currentStep": null,
+          "latestUpdate": "completed",
+          "completedSummary": null,
+          "updatedAt": "2026-03-19T08:53:06.035Z"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "session-stop:a2051cd239bb0b41c:2026-03-19T08:49:30.858Z",
+          "at": "2026-03-19T08:49:30.858Z",
+          "kind": "completion",
+          "agent": "scientist:a2051cd",
+          "detail": "completed",
+          "sourceKey": "session-stop:a2051cd239bb0b41c"
+        },
+        {
+          "id": "session-stop:aa74db37cedd2d2c7:2026-03-19T08:51:35.828Z",
+          "at": "2026-03-19T08:51:35.828Z",
+          "kind": "completion",
+          "agent": "scientist:aa74db3",
+          "detail": "completed",
+          "sourceKey": "session-stop:aa74db37cedd2d2c7"
+        },
+        {
+          "id": "session-start:a949f004b042eb84f:2026-03-19T08:52:06.507Z",
+          "at": "2026-03-19T08:52:06.507Z",
+          "kind": "update",
+          "agent": "architect:a949f00",
+          "detail": "started architect:a949f00",
+          "sourceKey": "session-start:a949f004b042eb84f"
+        },
+        {
+          "id": "session-stop:a949f004b042eb84f:2026-03-19T08:53:06.035Z",
+          "at": "2026-03-19T08:53:06.035Z",
+          "kind": "completion",
+          "agent": "architect:a949f00",
+          "detail": "completed",
+          "sourceKey": "session-stop:a949f004b042eb84f"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \\\"@/*\\\" --use-npm --yes 2>&1\",\"timeout\":120000,\"description\":\"Create Next.js 15 app with all fl...",
+  "error": "Exit code 1\nThe directory any21 contains files that could conflict:\n\n  .omc/\n\nEither try using a new directory name, or remove the files listed above.",
+  "timestamp": "2026-03-19T08:55:03.247Z",
+  "retry_count": 1
+}

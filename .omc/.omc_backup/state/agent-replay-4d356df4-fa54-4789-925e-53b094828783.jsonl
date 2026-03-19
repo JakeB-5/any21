@@ -1,0 +1,8 @@
+{"t":0,"agent":"a2051cd","agent_type":"scientist","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"aafdda8","agent_type":"scientist","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"aa74db3","agent_type":"scientist","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"aafdda8","agent_type":"scientist","event":"agent_stop","success":true,"duration_ms":251121}
+{"t":0,"agent":"a2051cd","agent_type":"scientist","event":"agent_stop","success":true,"duration_ms":283295}
+{"t":0,"agent":"aa74db3","agent_type":"scientist","event":"agent_stop","success":true,"duration_ms":400864}
+{"t":0,"agent":"a949f00","agent_type":"architect","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a949f00","agent_type":"architect","event":"agent_stop","success":true,"duration_ms":59528}

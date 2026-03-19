@@ -1,0 +1,42 @@
+{
+  "agents": [
+    {
+      "agent_id": "aa9300df2002ed264",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:44.137Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:52:12.315Z",
+      "duration_ms": 448178
+    },
+    {
+      "agent_id": "adc337b0b7f86c47d",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:49.017Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:52:44.815Z",
+      "duration_ms": 475798
+    },
+    {
+      "agent_id": "a8a76f4e184b2ef7b",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:54.528Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:51:50.691Z",
+      "duration_ms": 416163
+    },
+    {
+      "agent_id": "a11af597b2260cc50",
+      "agent_type": "project-init",
+      "started_at": "2026-03-19T08:54:47.626Z",
+      "parent_mode": "none",
+      "status": "running"
+    }
+  ],
+  "total_spawned": 4,
+  "total_completed": 3,
+  "total_failed": 0,
+  "last_updated": "2026-03-19T08:54:47.728Z"
+}

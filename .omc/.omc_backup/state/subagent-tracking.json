@@ -1,0 +1,44 @@
+{
+  "agents": [
+    {
+      "agent_id": "a2051cd239bb0b41c",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:47.563Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:49:30.858Z",
+      "duration_ms": 283295
+    },
+    {
+      "agent_id": "aafdda86cb84b57b6",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:51.628Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:49:02.749Z",
+      "duration_ms": 251121
+    },
+    {
+      "agent_id": "aa74db37cedd2d2c7",
+      "agent_type": "oh-my-claudecode:scientist",
+      "started_at": "2026-03-19T08:44:54.964Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:51:35.828Z",
+      "duration_ms": 400864
+    },
+    {
+      "agent_id": "a949f004b042eb84f",
+      "agent_type": "oh-my-claudecode:architect",
+      "started_at": "2026-03-19T08:52:06.507Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-19T08:53:06.035Z",
+      "duration_ms": 59528
+    }
+  ],
+  "total_spawned": 4,
+  "total_completed": 4,
+  "total_failed": 0,
+  "last_updated": "2026-03-19T08:53:06.137Z"
+}
